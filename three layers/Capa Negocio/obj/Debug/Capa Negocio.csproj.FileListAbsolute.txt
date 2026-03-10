@@ -1,0 +1,18 @@
+C:\Users\Usuario\source\repos\three layers\Capa Negocio\obj\Debug\Capa Negocio.csproj.AssemblyReference.cache
+C:\Users\Usuario\source\repos\three layers\Capa Negocio\obj\Debug\Capa Negocio.csproj.CoreCompileInputs.cache
+C:\Users\Usuario\source\repos\three layers\Capa Negocio\bin\Debug\Capa Negocio.dll
+C:\Users\Usuario\source\repos\three layers\Capa Negocio\bin\Debug\Capa Negocio.pdb
+C:\Users\Usuario\source\repos\three layers\Capa Negocio\bin\Debug\Capa Datos.dll
+C:\Users\Usuario\source\repos\three layers\Capa Negocio\bin\Debug\Capa Datos.pdb
+C:\Users\Usuario\source\repos\three layers\Capa Negocio\obj\Debug\Capa Neg.64FF6D98.Up2Date
+C:\Users\Usuario\source\repos\three layers\Capa Negocio\obj\Debug\Capa Negocio.dll
+C:\Users\Usuario\source\repos\three layers\Capa Negocio\obj\Debug\Capa Negocio.pdb
+C:\Users\luiss\Downloads\three layers\three layers\Capa Negocio\bin\Debug\Capa Negocio.dll
+C:\Users\luiss\Downloads\three layers\three layers\Capa Negocio\bin\Debug\Capa Negocio.pdb
+C:\Users\luiss\Downloads\three layers\three layers\Capa Negocio\bin\Debug\Capa Datos.dll
+C:\Users\luiss\Downloads\three layers\three layers\Capa Negocio\bin\Debug\Capa Datos.pdb
+C:\Users\luiss\Downloads\three layers\three layers\Capa Negocio\obj\Debug\Capa Negocio.csproj.AssemblyReference.cache
+C:\Users\luiss\Downloads\three layers\three layers\Capa Negocio\obj\Debug\Capa Negocio.csproj.CoreCompileInputs.cache
+C:\Users\luiss\Downloads\three layers\three layers\Capa Negocio\obj\Debug\Capa Neg.64FF6D98.Up2Date
+C:\Users\luiss\Downloads\three layers\three layers\Capa Negocio\obj\Debug\Capa Negocio.dll
+C:\Users\luiss\Downloads\three layers\three layers\Capa Negocio\obj\Debug\Capa Negocio.pdb

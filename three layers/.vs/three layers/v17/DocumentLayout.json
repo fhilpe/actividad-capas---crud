@@ -1,0 +1,107 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\luiss\\Downloads\\three layers\\three layers\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D8BC0657-351A-4197-A541-2BBE6A954699}|Capa Datos\\Capa Datos.csproj|C:\\Users\\luiss\\Downloads\\three layers\\three layers\\Capa Datos\\DALConexion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D8BC0657-351A-4197-A541-2BBE6A954699}|Capa Datos\\Capa Datos.csproj|solutionrelative:Capa Datos\\DALConexion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FDEF6102-4282-4CAC-A0A6-0D75879D9674}|three layers\\Capapresentacionn.csproj|C:\\Users\\luiss\\Downloads\\three layers\\three layers\\three layers\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{FDEF6102-4282-4CAC-A0A6-0D75879D9674}|three layers\\Capapresentacionn.csproj|solutionrelative:three layers\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D8BC0657-351A-4197-A541-2BBE6A954699}|Capa Datos\\Capa Datos.csproj|C:\\Users\\luiss\\Downloads\\three layers\\three layers\\Capa Datos\\DALUsuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D8BC0657-351A-4197-A541-2BBE6A954699}|Capa Datos\\Capa Datos.csproj|solutionrelative:Capa Datos\\DALUsuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FDEF6102-4282-4CAC-A0A6-0D75879D9674}|three layers\\Capapresentacionn.csproj|c:\\users\\luiss\\downloads\\three layers\\three layers\\three layers\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FDEF6102-4282-4CAC-A0A6-0D75879D9674}|three layers\\Capapresentacionn.csproj|solutionrelative:three layers\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C8996764-9D2D-4323-BDD9-4E46B727CD26}|Capa Negocio\\Capa Negocio.csproj|C:\\Users\\luiss\\Downloads\\three layers\\three layers\\Capa Negocio\\BLLUsuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C8996764-9D2D-4323-BDD9-4E46B727CD26}|Capa Negocio\\Capa Negocio.csproj|solutionrelative:Capa Negocio\\BLLUsuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\luiss\\Downloads\\three layers\\three layers\\three layers\\Form1.cs",
+              "RelativeDocumentMoniker": "three layers\\Form1.cs",
+              "ToolTip": "C:\\Users\\luiss\\Downloads\\three layers\\three layers\\three layers\\Form1.cs",
+              "RelativeToolTip": "three layers\\Form1.cs",
+              "ViewState": "AgIAAHcAAAAAAAAAAADwv4EAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-17T22:41:03.473Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "BLLUsuario.cs",
+              "DocumentMoniker": "C:\\Users\\luiss\\Downloads\\three layers\\three layers\\Capa Negocio\\BLLUsuario.cs",
+              "RelativeDocumentMoniker": "Capa Negocio\\BLLUsuario.cs",
+              "ToolTip": "C:\\Users\\luiss\\Downloads\\three layers\\three layers\\Capa Negocio\\BLLUsuario.cs",
+              "RelativeToolTip": "Capa Negocio\\BLLUsuario.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-17T22:09:02.417Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "DALUsuario.cs",
+              "DocumentMoniker": "C:\\Users\\luiss\\Downloads\\three layers\\three layers\\Capa Datos\\DALUsuario.cs",
+              "RelativeDocumentMoniker": "Capa Datos\\DALUsuario.cs",
+              "ToolTip": "C:\\Users\\luiss\\Downloads\\three layers\\three layers\\Capa Datos\\DALUsuario.cs",
+              "RelativeToolTip": "Capa Datos\\DALUsuario.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-17T22:01:15.198Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form1.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\luiss\\Downloads\\three layers\\three layers\\three layers\\Form1.cs",
+              "RelativeDocumentMoniker": "three layers\\Form1.cs",
+              "ToolTip": "C:\\Users\\luiss\\Downloads\\three layers\\three layers\\three layers\\Form1.cs [Dise\u00F1o]",
+              "RelativeToolTip": "three layers\\Form1.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-17T21:35:19.422Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "DALConexion.cs",
+              "DocumentMoniker": "C:\\Users\\luiss\\Downloads\\three layers\\three layers\\Capa Datos\\DALConexion.cs",
+              "RelativeDocumentMoniker": "Capa Datos\\DALConexion.cs",
+              "ToolTip": "C:\\Users\\luiss\\Downloads\\three layers\\three layers\\Capa Datos\\DALConexion.cs",
+              "RelativeToolTip": "Capa Datos\\DALConexion.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-17T22:00:53.096Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

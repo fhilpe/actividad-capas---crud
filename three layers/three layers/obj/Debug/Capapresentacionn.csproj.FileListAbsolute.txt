@@ -1,0 +1,31 @@
+C:\Users\Usuario\source\repos\three layers\three layers\bin\Debug\three layers.exe.config
+C:\Users\Usuario\source\repos\three layers\three layers\bin\Debug\three layers.exe
+C:\Users\Usuario\source\repos\three layers\three layers\bin\Debug\three layers.pdb
+C:\Users\Usuario\source\repos\three layers\three layers\obj\Debug\Capapresentacionn.csproj.AssemblyReference.cache
+C:\Users\Usuario\source\repos\three layers\three layers\obj\Debug\three_layers.Form1.resources
+C:\Users\Usuario\source\repos\three layers\three layers\obj\Debug\three_layers.Properties.Resources.resources
+C:\Users\Usuario\source\repos\three layers\three layers\obj\Debug\Capapresentacionn.csproj.GenerateResource.cache
+C:\Users\Usuario\source\repos\three layers\three layers\obj\Debug\Capapresentacionn.csproj.CoreCompileInputs.cache
+C:\Users\Usuario\source\repos\three layers\three layers\obj\Debug\three layers.exe
+C:\Users\Usuario\source\repos\three layers\three layers\obj\Debug\three layers.pdb
+C:\Users\Usuario\source\repos\three layers\three layers\bin\Debug\Capa Negocio.dll
+C:\Users\Usuario\source\repos\three layers\three layers\bin\Debug\Capa Datos.dll
+C:\Users\Usuario\source\repos\three layers\three layers\bin\Debug\Capa Negocio.pdb
+C:\Users\Usuario\source\repos\three layers\three layers\bin\Debug\Capa Datos.pdb
+C:\Users\Usuario\source\repos\three layers\three layers\obj\Debug\three layers.exe.config
+C:\Users\Usuario\source\repos\three layers\three layers\obj\Debug\Capapres.4BC4A5F9.Up2Date
+C:\Users\luiss\Downloads\three layers\three layers\three layers\bin\Debug\three layers.exe.config
+C:\Users\luiss\Downloads\three layers\three layers\three layers\bin\Debug\three layers.exe
+C:\Users\luiss\Downloads\three layers\three layers\three layers\bin\Debug\three layers.pdb
+C:\Users\luiss\Downloads\three layers\three layers\three layers\bin\Debug\Capa Negocio.dll
+C:\Users\luiss\Downloads\three layers\three layers\three layers\bin\Debug\Capa Datos.dll
+C:\Users\luiss\Downloads\three layers\three layers\three layers\bin\Debug\Capa Negocio.pdb
+C:\Users\luiss\Downloads\three layers\three layers\three layers\bin\Debug\Capa Datos.pdb
+C:\Users\luiss\Downloads\three layers\three layers\three layers\obj\Debug\Capapresentacionn.csproj.AssemblyReference.cache
+C:\Users\luiss\Downloads\three layers\three layers\three layers\obj\Debug\three_layers.Form1.resources
+C:\Users\luiss\Downloads\three layers\three layers\three layers\obj\Debug\three_layers.Properties.Resources.resources
+C:\Users\luiss\Downloads\three layers\three layers\three layers\obj\Debug\Capapresentacionn.csproj.GenerateResource.cache
+C:\Users\luiss\Downloads\three layers\three layers\three layers\obj\Debug\Capapresentacionn.csproj.CoreCompileInputs.cache
+C:\Users\luiss\Downloads\three layers\three layers\three layers\obj\Debug\Capapres.4BC4A5F9.Up2Date
+C:\Users\luiss\Downloads\three layers\three layers\three layers\obj\Debug\three layers.exe
+C:\Users\luiss\Downloads\three layers\three layers\three layers\obj\Debug\three layers.pdb
